@@ -1,3 +1,4 @@
+
 # Portfolio
 Run: `npm install`, `npm run dev`. Deploy: `npm run build`, publish `dist/` (Vercel or Netlify).
 
@@ -16,3 +17,5 @@ Contact form: get a free key at web3forms.com and set `VITE_WEB3FORMS_KEY` in `.
 4. Redeploy. Canonical URL, share image and sitemap follow the production domain (set `SITE_URL` to override).
 
 Photo: `profile.jpg`, `.png` or `.webp`. Certificates may be `.pdf`, `.jpg` or `.png`.
+=======
+# charan-portfolio
